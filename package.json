@@ -35,8 +35,8 @@
     "zod": "^3.25.76"
   },
   "devDependencies": {
-    "@storybook/addon-links": "^10.2.7",
-    "@storybook/nextjs": "^10.2.7",
+    "@storybook/addon-links": "^10.6.11",
+    "@storybook/nextjs": "^10.6.11",
     "@types/node": "^22.19.9",
     "@types/react": "^19.2.13",
     "ajv": "^8.17.1",
@@ -45,7 +45,7 @@
     "eslint-config-next": "^15.5.12",
     "oidc-provider": "^9.6.0",
     "prisma": "^7.3.0",
-    "storybook": "^10.2.7",
+    "storybook": "^10.6.11",
     "typescript": "^5.9.3"
   }
 }
