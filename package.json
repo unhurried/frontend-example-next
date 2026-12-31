@@ -21,7 +21,7 @@
     "@trpc/next": "^11.9.0",
     "@trpc/react-query": "^11.9.0",
     "@trpc/server": "^11.9.0",
-    "axios": "^1.13.4",
+    "axios": "^1.23.0",
     "better-sqlite3": "^12.6.2",
     "formik": "^2.4.9",
     "next": "^15.5.12",
