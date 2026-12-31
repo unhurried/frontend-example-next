@@ -47,5 +47,8 @@
     "prisma": "^7.3.0",
     "storybook": "^10.2.7",
     "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "hono": "^4.13.26"
   }
 }
